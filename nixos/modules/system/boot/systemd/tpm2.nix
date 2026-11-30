@@ -115,6 +115,7 @@
         # log and cannot include PCR 11 in the policy.
         systemd.tpm2.pcrphases.enable = lib.mkDefault true;
         boot.initrd.systemd.tpm2.pcrphases.enable = lib.mkDefault true;
+        boot.initrd.systemd.tpm2.pcrosseparator.enable = lib.mkDefault true;
 
         systemd.additionalUpstreamSystemUnits = [
           "systemd-pcrlock-firmware-code.service"
